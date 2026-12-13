@@ -17,7 +17,7 @@ const validators = {
   nombre: (v) => (v.trim().length >= 3 ? '' : 'Escribe tu nombre completo.'),
   telefono: (v) => {
     if (!v.trim()) return 'Escribe tu número de teléfono.';
-    return isValidPhone(v) ? '' : 'Escribe un número válido de 10 dígitos, por ejemplo 300 123 4567.';
+    return isValidPhone(v) ? '' : 'Escribe un número de celular válido de 10 dígitos.';
   },
   correo: (v) => {
     if (!v.trim()) return 'Escribe tu correo electrónico.';

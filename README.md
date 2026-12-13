@@ -24,7 +24,7 @@ npm test           # pruebas automáticas (requiere npm run build y Google Chrom
 
 ### Hostinger
 
-1. Ejecuta `npm run build` y comprime el **contenido** de `dist/` en un .zip (no la carpeta `dist`).
+1. Ejecuta `npm run build` y luego `python scripts/crear-zip.py`: crea `valtec-hostinger.zip` en la carpeta Documentos.
 2. En hPanel: **Sitios web → Administrar → Administrador de archivos → `public_html`**.
 3. Borra lo que haya dentro de `public_html` (por ejemplo `default.php`), sube el .zip y elige **Extraer**.
 4. Comprueba que `index.html` y `.htaccess` quedaron directamente dentro de `public_html`, y borra el .zip.

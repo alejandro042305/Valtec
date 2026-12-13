@@ -5,12 +5,12 @@ import { company, fullAddress } from './company.js';
  * mensaje basta con editar este archivo.
  */
 export const contact = {
-  phoneDisplay: '300 441 3066',
-  phoneHref: 'tel:3004413066',
-  phoneE164: '+573004413066',
+  phoneDisplay: '322 938 3927',
+  phoneHref: 'tel:3229383927',
+  phoneE164: '+573229383927',
   email: 'serviciovaltec@gmail.com',
   /** Número de WhatsApp con indicativo y sin signos (Colombia, +57). */
-  whatsappNumber: '573004413066',
+  whatsappNumber: '573229383927',
   /**
    * Endpoint opcional para el formulario (Formspree, Web3Forms, una función
    * propia...). Debe aceptar POST con JSON. Mientras esté vacío, el formulario
